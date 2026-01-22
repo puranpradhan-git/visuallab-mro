@@ -1,0 +1,6 @@
+# environment 
+
+.env 
+.tmp
+login.php
+/vendor
